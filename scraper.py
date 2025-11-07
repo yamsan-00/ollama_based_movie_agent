@@ -5,7 +5,7 @@ import logging
 import requests
 from datetime import datetime, timedelta, date
 from typing import Dict, List, Optional
-from config import CACHE_EXPIRY_SECONDS, MAX_INPUT_ATTEMPTS, VERBOSE_LOGGING
+from configs import CACHE_EXPIRY_SECONDS, MAX_INPUT_ATTEMPTS, VERBOSE_LOGGING
 from utils import timeit
 
 logging.basicConfig(
