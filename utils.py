@@ -1,7 +1,7 @@
 import logging
 import time
 from functools import wraps
-from config import VERBOSE_LOGGING
+from configs import VERBOSE_LOGGING
 
 # Timing decorator
 def timeit(func):

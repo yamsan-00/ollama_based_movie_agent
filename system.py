@@ -7,8 +7,8 @@ import logging
 import schedule
 from scraper import MovieScraper
 from database import MovieDatabase
-from chatbot import MovieChatbot
-from config import MAX_INPUT_ATTEMPTS, VERBOSE_LOGGING, CACHE_EXPIRY_SECONDS
+from bot import MovieChatbot
+from configs import MAX_INPUT_ATTEMPTS, VERBOSE_LOGGING, CACHE_EXPIRY_SECONDS
 from utils import timeit
 
 logging.basicConfig(
