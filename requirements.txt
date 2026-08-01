@@ -1,0 +1,10 @@
+# ollama_based_movie_agent requirements
+# Pinned to known-working major versions; adjust as needed.
+
+streamlit>=1.28
+requests>=2.31
+mysql-connector-python>=8.3
+pandas>=2.1
+Pillow>=10.0
+ollama>=0.1.7
+python-dotenv>=1.0
